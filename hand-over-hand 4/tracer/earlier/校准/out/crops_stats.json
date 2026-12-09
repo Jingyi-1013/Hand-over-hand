@@ -1,0 +1,74 @@
+[
+ {
+  "name": "large swirl",
+  "win_cm": [
+   40,
+   19,
+   12,
+   8
+  ],
+  "old_regions": 145,
+  "new_median": 1.587075928917609,
+  "new_share_gt10": 0.0038461538461538464
+ },
+ {
+  "name": "left sky and star",
+  "win_cm": [
+   20,
+   29,
+   12,
+   8
+  ],
+  "old_regions": 142,
+  "new_median": 1.545745826602046,
+  "new_share_gt10": 0.03076923076923077
+ },
+ {
+  "name": "moon",
+  "win_cm": [
+   76,
+   3,
+   12,
+   8
+  ],
+  "old_regions": 120,
+  "new_median": 2.058239095315024,
+  "new_share_gt10": 0.15384615384615385
+ },
+ {
+  "name": "hills",
+  "win_cm": [
+   57,
+   44,
+   12,
+   8
+  ],
+  "old_regions": 121,
+  "new_median": 1.950780829294561,
+  "new_share_gt10": 0.0
+ },
+ {
+  "name": "cypress and sky",
+  "win_cm": [
+   12,
+   36,
+   12,
+   8
+  ],
+  "old_regions": 144,
+  "new_median": 13.878648357565964,
+  "new_share_gt10": 0.5846153846153846
+ },
+ {
+  "name": "upper-left sky",
+  "win_cm": [
+   4,
+   4,
+   12,
+   8
+  ],
+  "old_regions": 176,
+  "new_median": 1.1655088852988689,
+  "new_share_gt10": 0.0
+ }
+]

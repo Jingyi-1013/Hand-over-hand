@@ -1,0 +1,52 @@
+[
+ {
+  "number": "7,736 marks",
+  "status": "WITHDRAWN",
+  "reason": "Not a count. The method gave 0.85–1.38 pieces per cm² on every test canvas, while the true number was 0.2–8.4. New range: about 2,200–14,800 strokes laid; 4,400–11,400 pieces visible."
+ },
+ {
+  "number": "median mark 1.9 cm",
+  "status": "CHANGES",
+  "reason": "VISIBLE stretch: about 1.0–3.0 cm (median by area; reading 1.8 cm, error factor 1.7). Outside the dark areas: quarter under 0.7, half under 1.5, 90% under 5 cm. LAID stroke: equal to that where he painted once, 2–7 times longer where he painted over his own marks. Range 1.5–13.5 cm."
+ },
+ {
+  "number": "136 m of brush path",
+  "status": "CHANGES",
+  "reason": "Visible paint path about 65–155 m. Path the brush really travelled on canvas: at least that, up to about 550 m if he painted over his own marks."
+ },
+ {
+  "number": "71% finger-scale, nothing at forearm scale",
+  "status": "WITHDRAWN",
+  "reason": "The old method could not have seen a long stroke. What we can say: 67% of the painted area is in visible stretches up to 3 cm, 21% in 3–10 cm, 11% over 10 cm. 87% of the long ones are in the dark cypress and hills, where colour cannot show where one stroke ends. In the sky: 2% over 10 cm."
+ },
+ {
+  "number": "0.3 s per mark",
+  "status": "WITHDRAWN",
+  "reason": "An assumed tempo multiplied by a method-bound length."
+ },
+ {
+  "number": "42 min on canvas, 83 min in all",
+  "status": "WITHDRAWN",
+  "reason": "Scales with the path (65 to 550 m) and with the tempo, which is still a free number."
+ },
+ {
+  "number": "about 150 m in the air; \"more than half of the hand's journey never touched the canvas\"",
+  "status": "WITHDRAWN",
+  "reason": "Depends on the number of marks, on their order (evidence for 6%) and on assumed lift heights."
+ },
+ {
+  "number": "40% of marks in parallel runs",
+  "status": "STANDS",
+  "reason": "As a share: 40% (old pieces), 31–37% (pieces without the size cap), against 10–21% for randomly placed marks. Test canvases painted lane by lane give 38–50%. The counts (309 runs, 4 marks per run, 4.6 mm apart) are method-bound: indicative only."
+ },
+ {
+  "number": "\"one mark is shorter than a heartbeat\"",
+  "status": "WITHDRAWN",
+  "reason": "Rested on 0.3 s per mark."
+ },
+ {
+  "number": "\"one run is about one breath\"",
+  "status": "HYPOTHESIS",
+  "reason": "Never a measurement. No number supports it now. It is what the living-painter test can check."
+ }
+]

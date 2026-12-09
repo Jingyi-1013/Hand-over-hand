@@ -1,0 +1,76 @@
+{
+ "dark_area_share": 0.36103770708405325,
+ "share_gt10_dark": 0.2669434865226265,
+ "share_gt10_not_dark": 0.022030460889966994,
+ "median_not_dark": 1.5209477652127086,
+ "median_dark": 2.7112547119009154,
+ "q_not_dark_25_50_75_90": [
+  0.727409800753904,
+  1.5209477652127086,
+  2.926171243941841,
+  5.042272482498653
+ ],
+ "share_of_all_gt10_that_is_dark": 0.8725557855992638,
+ "ranges": {
+  "pieces": [
+   4379.780834238337,
+   11395.12411866261
+  ],
+  "laid": [
+   2223.2148365101125,
+   14786.61712126649
+  ],
+  "vis_path": [
+   64.91596897355853,
+   156.11397703371975
+  ],
+  "laid_path": [
+   80.53776455297873,
+   550.870778004137
+  ]
+ },
+ "laid_median_cm_in_matched_benches": [
+  1.5,
+  13.5
+ ],
+ "single_layer_matched_bench": [
+  {
+   "tag": "B_L2_c1_s0",
+   "laid_med": 1.5,
+   "piece_med": 1.25,
+   "seed_laid": 1.85,
+   "seed_vis": 1.55
+  }
+ ],
+ "laid_over_visible_ratio_by_cover": {
+  "1": [
+   1.15,
+   1.46
+  ],
+  "2": [
+   1.84,
+   4.69
+  ],
+  "4": [
+   2.0,
+   7.43
+  ]
+ },
+ "region_density_per_cm2_bench_cap6_all": [
+  0.85,
+  1.38
+ ],
+ "true_laid_density_per_cm2_bench": [
+  0.2,
+  8.41
+ ],
+ "sn_region_density_per_cm2": 1.14,
+ "cap6_path_over_visible_path_bench": [
+  0.82,
+  1.52
+ ],
+ "cap6_path_over_laid_path_bench": [
+  0.23,
+  1.05
+ ]
+}

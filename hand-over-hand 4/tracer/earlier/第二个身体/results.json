@@ -1,0 +1,1461 @@
+{
+ "body_positions_at_90pct_reach_40cm_standoff": {
+  "sn": 1,
+  "ag": 8,
+  "wl": 16,
+  "trip": 44
+ },
+ "reach_on_canvas_cm": 61.4,
+ "flow": {
+  "sn25": {
+   "name": "sn25",
+   "px_per_cm": 25.2242,
+   "seeds": 40000,
+   "width_star_mm": 3.2,
+   "threshold_dE": 12.18,
+   "plateau_dE": 23.15,
+   "run_length_cm_p10_25_50_75_90_99": [
+    0.83,
+    1.47,
+    2.7,
+    5.19,
+    12.49,
+    46.58
+   ],
+   "run_length_mean_cm": 5.42,
+   "band_share_of_painted_area": {
+    "<=3 cm (finger travel)": 0.545,
+    "3-10 cm (wrist travel)": 0.33,
+    "10-30 cm (forearm, elbow)": 0.1,
+    ">30 cm (whole arm, shoulder)": 0.025
+   },
+   "coherence_median": 0.676,
+   "along_dE_at_cm": {
+    "0.5": 7.52,
+    "1": 10.61,
+    "2": 13.48,
+    "3": 14.83,
+    "5": 16.37,
+    "10": 18.52,
+    "20": 20.95,
+    "30": 22.19
+   },
+   "across_dE_at_cm": {
+    "0.2": 9.29,
+    "0.5": 13.85,
+    "1": 14.57,
+    "2": 17.66,
+    "3": 20.0,
+    "5": 23.15
+   }
+  },
+  "monet25": {
+   "name": "monet25",
+   "px_per_cm": 25.2242,
+   "seeds": 40000,
+   "width_star_mm": 4.4,
+   "threshold_dE": 5.94,
+   "plateau_dE": 11.49,
+   "run_length_cm_p10_25_50_75_90_99": [
+    0.67,
+    1.15,
+    2.1,
+    3.92,
+    6.82,
+    34.33
+   ],
+   "run_length_mean_cm": 3.72,
+   "band_share_of_painted_area": {
+    "<=3 cm (finger travel)": 0.648,
+    "3-10 cm (wrist travel)": 0.306,
+    "10-30 cm (forearm, elbow)": 0.035,
+    ">30 cm (whole arm, shoulder)": 0.011
+   },
+   "coherence_median": 0.486,
+   "along_dE_at_cm": {
+    "0.5": 4.44,
+    "1": 6.0,
+    "2": 7.65,
+    "3": 8.61,
+    "5": 9.75,
+    "10": 10.93,
+    "20": 11.91,
+    "30": 12.28
+   },
+   "across_dE_at_cm": {
+    "0.2": 3.88,
+    "0.5": 6.16,
+    "1": 8.06,
+    "2": 9.72,
+    "3": 10.48,
+    "5": 11.49
+   }
+  },
+  "sn10": {
+   "name": "sn10",
+   "px_per_cm": 10.5932,
+   "seeds": 40000,
+   "width_star_mm": 3.8,
+   "threshold_dE": 12.68,
+   "plateau_dE": 22.83,
+   "run_length_cm_p10_25_50_75_90_99": [
+    1.04,
+    1.79,
+    3.21,
+    6.32,
+    15.01,
+    69.67
+   ],
+   "run_length_mean_cm": 6.92,
+   "band_share_of_painted_area": {
+    "<=3 cm (finger travel)": 0.462,
+    "3-10 cm (wrist travel)": 0.387,
+    "10-30 cm (forearm, elbow)": 0.111,
+    ">30 cm (whole arm, shoulder)": 0.04
+   },
+   "coherence_median": 0.72,
+   "along_dE_at_cm": {
+    "0.5": 7.15,
+    "1": 9.91,
+    "2": 12.88,
+    "3": 14.19,
+    "5": 15.79,
+    "10": 18.01,
+    "20": 20.02,
+    "30": 21.17
+   },
+   "across_dE_at_cm": {
+    "0.2": 8.55,
+    "0.5": 13.52,
+    "1": 14.08,
+    "2": 17.26,
+    "3": 19.6,
+    "5": 22.78
+   }
+  },
+  "ag10": {
+   "name": "ag10",
+   "px_per_cm": 10.5932,
+   "seeds": 40000,
+   "width_star_mm": 4.7,
+   "threshold_dE": 6.06,
+   "plateau_dE": 11.38,
+   "run_length_cm_p10_25_50_75_90_99": [
+    0.85,
+    1.42,
+    2.45,
+    4.63,
+    7.93,
+    39.85
+   ],
+   "run_length_mean_cm": 4.27,
+   "band_share_of_painted_area": {
+    "<=3 cm (finger travel)": 0.577,
+    "3-10 cm (wrist travel)": 0.36,
+    "10-30 cm (forearm, elbow)": 0.051,
+    ">30 cm (whole arm, shoulder)": 0.011
+   },
+   "coherence_median": 0.572,
+   "along_dE_at_cm": {
+    "0.5": 4.24,
+    "1": 5.66,
+    "2": 7.41,
+    "3": 8.3,
+    "5": 9.44,
+    "10": 10.7,
+    "20": 11.66,
+    "30": 12.1
+   },
+   "across_dE_at_cm": {
+    "0.2": 3.6,
+    "0.5": 6.06,
+    "1": 7.81,
+    "2": 9.61,
+    "3": 10.38,
+    "5": 11.38
+   }
+  },
+  "wl10": {
+   "name": "wl10",
+   "px_per_cm": 10.5932,
+   "seeds": 40000,
+   "width_star_mm": 4.7,
+   "threshold_dE": 4.79,
+   "plateau_dE": 8.98,
+   "run_length_cm_p10_25_50_75_90_99": [
+    0.57,
+    0.94,
+    1.6,
+    2.93,
+    5.29,
+    31.06
+   ],
+   "run_length_mean_cm": 3.05,
+   "band_share_of_painted_area": {
+    "<=3 cm (finger travel)": 0.752,
+    "3-10 cm (wrist travel)": 0.217,
+    "10-30 cm (forearm, elbow)": 0.021,
+    ">30 cm (whole arm, shoulder)": 0.01
+   },
+   "coherence_median": 0.406,
+   "along_dE_at_cm": {
+    "0.5": 4.2,
+    "1": 5.44,
+    "2": 6.57,
+    "3": 7.14,
+    "5": 7.85,
+    "10": 8.6,
+    "20": 9.17,
+    "30": 9.41
+   },
+   "across_dE_at_cm": {
+    "0.2": 3.24,
+    "0.5": 4.79,
+    "1": 5.95,
+    "2": 7.33,
+    "3": 8.06,
+    "5": 8.95
+   }
+  },
+  "synA": {
+   "name": "synA",
+   "px_per_cm": 25.2242,
+   "seeds": 40000,
+   "width_star_mm": 2.0,
+   "threshold_dE": 20.24,
+   "plateau_dE": 38.1,
+   "run_length_cm_p10_25_50_75_90_99": [
+    0.56,
+    0.91,
+    1.59,
+    2.62,
+    3.69,
+    6.74
+   ],
+   "run_length_mean_cm": 1.98,
+   "band_share_of_painted_area": {
+    "<=3 cm (finger travel)": 0.808,
+    "3-10 cm (wrist travel)": 0.19,
+    "10-30 cm (forearm, elbow)": 0.001,
+    ">30 cm (whole arm, shoulder)": 0.001
+   },
+   "coherence_median": 0.636,
+   "along_dE_at_cm": {
+    "0.5": 17.58,
+    "1": 25.2,
+    "2": 31.73,
+    "3": 35.14,
+    "5": 38.19,
+    "10": 40.19,
+    "20": 41.17,
+    "30": 41.53
+   },
+   "across_dE_at_cm": {
+    "0.2": 20.24,
+    "0.5": 36.67,
+    "1": 37.16,
+    "2": 37.92,
+    "3": 37.93,
+    "5": 38.12
+   }
+  },
+  "synB": {
+   "name": "synB",
+   "px_per_cm": 25.2242,
+   "seeds": 40000,
+   "width_star_mm": 4.4,
+   "threshold_dE": 22.0,
+   "plateau_dE": 43.62,
+   "run_length_cm_p10_25_50_75_90_99": [
+    1.27,
+    2.34,
+    4.44,
+    8.72,
+    16.1,
+    63.11
+   ],
+   "run_length_mean_cm": 7.65,
+   "band_share_of_painted_area": {
+    "<=3 cm (finger travel)": 0.336,
+    "3-10 cm (wrist travel)": 0.454,
+    "10-30 cm (forearm, elbow)": 0.179,
+    ">30 cm (whole arm, shoulder)": 0.031
+   },
+   "coherence_median": 0.842,
+   "along_dE_at_cm": {
+    "0.5": 8.31,
+    "1": 14.8,
+    "2": 22.64,
+    "3": 27.37,
+    "5": 33.2,
+    "10": 38.3,
+    "20": 41.61,
+    "30": 42.46
+   },
+   "across_dE_at_cm": {
+    "0.2": 6.18,
+    "0.5": 24.26,
+    "1": 40.9,
+    "2": 42.74,
+    "3": 43.88,
+    "5": 43.57
+   }
+  }
+ },
+ "strokes": {
+  "sn25_cap6": {
+   "n_all": 6594,
+   "n_main(area>=0.25cm2)": 4047,
+   "area_share_main": 0.953,
+   "painted_area_covered_share": 1.0,
+   "length_cm_main_p10_25_50_75_90": [
+    0.92,
+    1.26,
+    2.04,
+    3.73,
+    6.02
+   ],
+   "length_cm_area_weighted_median": 4.49,
+   "length_max_cm": 12.5,
+   "length_p99_cm": 9.3,
+   "width_mm_main_p10_50_90": [
+    3.1,
+    4.5,
+    7.4
+   ],
+   "width_mm_area_weighted_median": 6.0,
+   "total_path_m_all": 127.8,
+   "total_path_m_main": 113.9,
+   "path_m_per_m2_of_canvas": 188.3,
+   "n_len>=1.5cm": 2678,
+   "share_clearly_curved": 0.39,
+   "share_nearly_straight": 0.355,
+   "n_curved": 1045,
+   "arc_radius_cm_curved_p10_25_50_75_90": [
+    1.16,
+    1.62,
+    2.42,
+    3.82,
+    6.34
+   ],
+   "radius_bands_share_of_curved": {
+    "fingers <4 cm": 0.767,
+    "wrist 4-15 cm": 0.232,
+    "elbow 15-45 cm": 0.001,
+    "shoulder >45 cm": 0.0
+   },
+   "radius_bands_share_of_curved_by_length": {
+    "fingers <4 cm": 0.628,
+    "wrist 4-15 cm": 0.37,
+    "elbow 15-45 cm": 0.003,
+    "shoulder >45 cm": 0.0
+   },
+   "length_bands_share_main": {
+    "<=3 cm (finger travel)": 0.666,
+    "3-10 cm (wrist travel)": 0.33,
+    "10-30 cm (forearm, elbow)": 0.004,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "length_bands_share_of_paint_area": {
+    "<=3 cm (finger travel)": 0.29,
+    "3-10 cm (wrist travel)": 0.696,
+    "10-30 cm (forearm, elbow)": 0.014,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "length_bands_share_of_path": {
+    "<=3 cm (finger travel)": 0.377,
+    "3-10 cm (wrist travel)": 0.608,
+    "10-30 cm (forearm, elbow)": 0.015,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "straight_orientation_share_15deg_bins": [
+    0.118,
+    0.16,
+    0.132,
+    0.065,
+    0.036,
+    0.063,
+    0.093,
+    0.054,
+    0.038,
+    0.045,
+    0.067,
+    0.129
+   ],
+   "orientation_peak_bin_share (1/12=0.083 if none)": 0.16,
+   "orientation_anisotropy (0 none, 1 all parallel)": 0.256,
+   "share_rising_right(0-90deg)_of_straight_length": 0.574,
+   "neighbour_pairs": 16960,
+   "side_by_side_links": 1497,
+   "strokes(>=1cm)_in_runs_of_3+": 0.395,
+   "runs_of_3+: count, median size, p90 size, max": [
+    272,
+    4.0,
+    9.0,
+    33
+   ],
+   "spacing_mm_median": 5.0,
+   "spacing_CV_all_links_pooled": 0.358,
+   "spacing_CV_within_run_median (runs with 4+ links)": 0.243,
+   "length_CV_within_run_median": 0.313,
+   "length_CV_all_strokes>=1cm": 0.669
+  },
+  "monet25_cap6": {
+   "n_all": 30987,
+   "n_main(area>=0.25cm2)": 18575,
+   "area_share_main": 0.955,
+   "painted_area_covered_share": 1.0,
+   "length_cm_main_p10_25_50_75_90": [
+    0.87,
+    1.14,
+    1.9,
+    3.69,
+    5.47
+   ],
+   "length_cm_area_weighted_median": 4.27,
+   "length_max_cm": 14.9,
+   "length_p99_cm": 8.0,
+   "width_mm_main_p10_50_90": [
+    3.3,
+    5.0,
+    9.6
+   ],
+   "width_mm_area_weighted_median": 7.8,
+   "total_path_m_all": 548.4,
+   "total_path_m_main": 482.5,
+   "path_m_per_m2_of_canvas": 155.1,
+   "n_len>=1.5cm": 11260,
+   "share_clearly_curved": 0.474,
+   "share_nearly_straight": 0.265,
+   "n_curved": 5338,
+   "arc_radius_cm_curved_p10_25_50_75_90": [
+    0.96,
+    1.3,
+    1.88,
+    2.71,
+    3.86
+   ],
+   "radius_bands_share_of_curved": {
+    "fingers <4 cm": 0.911,
+    "wrist 4-15 cm": 0.089,
+    "elbow 15-45 cm": 0.0,
+    "shoulder >45 cm": 0.0
+   },
+   "radius_bands_share_of_curved_by_length": {
+    "fingers <4 cm": 0.856,
+    "wrist 4-15 cm": 0.144,
+    "elbow 15-45 cm": 0.0,
+    "shoulder >45 cm": 0.0
+   },
+   "length_bands_share_main": {
+    "<=3 cm (finger travel)": 0.681,
+    "3-10 cm (wrist travel)": 0.318,
+    "10-30 cm (forearm, elbow)": 0.001,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "length_bands_share_of_paint_area": {
+    "<=3 cm (finger travel)": 0.282,
+    "3-10 cm (wrist travel)": 0.715,
+    "10-30 cm (forearm, elbow)": 0.003,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "length_bands_share_of_path": {
+    "<=3 cm (finger travel)": 0.394,
+    "3-10 cm (wrist travel)": 0.602,
+    "10-30 cm (forearm, elbow)": 0.004,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "straight_orientation_share_15deg_bins": [
+    0.076,
+    0.066,
+    0.042,
+    0.056,
+    0.108,
+    0.143,
+    0.144,
+    0.137,
+    0.061,
+    0.047,
+    0.054,
+    0.067
+   ],
+   "orientation_peak_bin_share (1/12=0.083 if none)": 0.144,
+   "orientation_anisotropy (0 none, 1 all parallel)": 0.24,
+   "share_rising_right(0-90deg)_of_straight_length": 0.49,
+   "neighbour_pairs": 80014,
+   "side_by_side_links": 3977,
+   "strokes(>=1cm)_in_runs_of_3+": 0.212,
+   "runs_of_3+: count, median size, p90 size, max": [
+    818,
+    3.0,
+    6.0,
+    24
+   ],
+   "spacing_mm_median": 5.9,
+   "spacing_CV_all_links_pooled": 0.434,
+   "spacing_CV_within_run_median (runs with 4+ links)": 0.264,
+   "length_CV_within_run_median": 0.283,
+   "length_CV_all_strokes>=1cm": 0.621
+  },
+  "sn10_cap6": {
+   "n_all": 4971,
+   "n_main(area>=0.25cm2)": 3362,
+   "area_share_main": 0.968,
+   "painted_area_covered_share": 0.999,
+   "length_cm_main_p10_25_50_75_90": [
+    0.84,
+    1.19,
+    2.14,
+    4.2,
+    6.06
+   ],
+   "length_cm_area_weighted_median": 4.68,
+   "length_max_cm": 11.6,
+   "length_p99_cm": 8.4,
+   "width_mm_main_p10_50_90": [
+    3.7,
+    5.4,
+    8.9
+   ],
+   "width_mm_area_weighted_median": 7.3,
+   "total_path_m_all": 104.6,
+   "total_path_m_main": 96.0,
+   "path_m_per_m2_of_canvas": 154.0,
+   "n_len>=1.5cm": 2180,
+   "share_clearly_curved": 0.386,
+   "share_nearly_straight": 0.338,
+   "n_curved": 842,
+   "arc_radius_cm_curved_p10_25_50_75_90": [
+    1.17,
+    1.58,
+    2.42,
+    3.82,
+    5.7
+   ],
+   "radius_bands_share_of_curved": {
+    "fingers <4 cm": 0.771,
+    "wrist 4-15 cm": 0.229,
+    "elbow 15-45 cm": 0.0,
+    "shoulder >45 cm": 0.0
+   },
+   "radius_bands_share_of_curved_by_length": {
+    "fingers <4 cm": 0.66,
+    "wrist 4-15 cm": 0.34,
+    "elbow 15-45 cm": 0.0,
+    "shoulder >45 cm": 0.0
+   },
+   "length_bands_share_main": {
+    "<=3 cm (finger travel)": 0.632,
+    "3-10 cm (wrist travel)": 0.368,
+    "10-30 cm (forearm, elbow)": 0.001,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "length_bands_share_of_paint_area": {
+    "<=3 cm (finger travel)": 0.256,
+    "3-10 cm (wrist travel)": 0.742,
+    "10-30 cm (forearm, elbow)": 0.002,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "length_bands_share_of_path": {
+    "<=3 cm (finger travel)": 0.335,
+    "3-10 cm (wrist travel)": 0.662,
+    "10-30 cm (forearm, elbow)": 0.002,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "straight_orientation_share_15deg_bins": [
+    0.133,
+    0.146,
+    0.122,
+    0.06,
+    0.048,
+    0.075,
+    0.064,
+    0.062,
+    0.035,
+    0.038,
+    0.086,
+    0.131
+   ],
+   "orientation_peak_bin_share (1/12=0.083 if none)": 0.146,
+   "orientation_anisotropy (0 none, 1 all parallel)": 0.267,
+   "share_rising_right(0-90deg)_of_straight_length": 0.583,
+   "neighbour_pairs": 12894,
+   "side_by_side_links": 1082,
+   "strokes(>=1cm)_in_runs_of_3+": 0.351,
+   "runs_of_3+: count, median size, p90 size, max": [
+    191,
+    4.0,
+    8.0,
+    22
+   ],
+   "spacing_mm_median": 6.3,
+   "spacing_CV_all_links_pooled": 0.333,
+   "spacing_CV_within_run_median (runs with 4+ links)": 0.235,
+   "length_CV_within_run_median": 0.302,
+   "length_CV_all_strokes>=1cm": 0.612
+  },
+  "ag10_cap6": {
+   "n_all": 20910,
+   "n_main(area>=0.25cm2)": 15191,
+   "area_share_main": 0.977,
+   "painted_area_covered_share": 1.0,
+   "length_cm_main_p10_25_50_75_90": [
+    0.79,
+    1.13,
+    2.21,
+    4.13,
+    5.52
+   ],
+   "length_cm_area_weighted_median": 4.31,
+   "length_max_cm": 14.0,
+   "length_p99_cm": 7.5,
+   "width_mm_main_p10_50_90": [
+    4.0,
+    6.5,
+    11.1
+   ],
+   "width_mm_area_weighted_median": 9.0,
+   "total_path_m_all": 447.4,
+   "total_path_m_main": 418.3,
+   "path_m_per_m2_of_canvas": 126.5,
+   "n_len>=1.5cm": 9755,
+   "share_clearly_curved": 0.476,
+   "share_nearly_straight": 0.266,
+   "n_curved": 4643,
+   "arc_radius_cm_curved_p10_25_50_75_90": [
+    1.04,
+    1.39,
+    1.94,
+    2.73,
+    3.8
+   ],
+   "radius_bands_share_of_curved": {
+    "fingers <4 cm": 0.915,
+    "wrist 4-15 cm": 0.085,
+    "elbow 15-45 cm": 0.0,
+    "shoulder >45 cm": 0.0
+   },
+   "radius_bands_share_of_curved_by_length": {
+    "fingers <4 cm": 0.871,
+    "wrist 4-15 cm": 0.129,
+    "elbow 15-45 cm": 0.0,
+    "shoulder >45 cm": 0.0
+   },
+   "length_bands_share_main": {
+    "<=3 cm (finger travel)": 0.613,
+    "3-10 cm (wrist travel)": 0.386,
+    "10-30 cm (forearm, elbow)": 0.001,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "length_bands_share_of_paint_area": {
+    "<=3 cm (finger travel)": 0.243,
+    "3-10 cm (wrist travel)": 0.755,
+    "10-30 cm (forearm, elbow)": 0.002,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "length_bands_share_of_path": {
+    "<=3 cm (finger travel)": 0.327,
+    "3-10 cm (wrist travel)": 0.67,
+    "10-30 cm (forearm, elbow)": 0.003,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "straight_orientation_share_15deg_bins": [
+    0.098,
+    0.081,
+    0.052,
+    0.054,
+    0.09,
+    0.135,
+    0.14,
+    0.11,
+    0.054,
+    0.036,
+    0.07,
+    0.081
+   ],
+   "orientation_peak_bin_share (1/12=0.083 if none)": 0.14,
+   "orientation_anisotropy (0 none, 1 all parallel)": 0.136,
+   "share_rising_right(0-90deg)_of_straight_length": 0.51,
+   "neighbour_pairs": 55779,
+   "side_by_side_links": 2967,
+   "strokes(>=1cm)_in_runs_of_3+": 0.201,
+   "runs_of_3+: count, median size, p90 size, max": [
+    611,
+    3.0,
+    6.0,
+    20
+   ],
+   "spacing_mm_median": 7.7,
+   "spacing_CV_all_links_pooled": 0.371,
+   "spacing_CV_within_run_median (runs with 4+ links)": 0.256,
+   "length_CV_within_run_median": 0.256,
+   "length_CV_all_strokes>=1cm": 0.548
+  },
+  "wl10_cap6": {
+   "n_all": 49783,
+   "n_main(area>=0.25cm2)": 35635,
+   "area_share_main": 0.976,
+   "painted_area_covered_share": 0.999,
+   "length_cm_main_p10_25_50_75_90": [
+    0.74,
+    1.05,
+    2.05,
+    4.02,
+    5.22
+   ],
+   "length_cm_area_weighted_median": 4.2,
+   "length_max_cm": 16.7,
+   "length_p99_cm": 6.9,
+   "width_mm_main_p10_50_90": [
+    4.3,
+    6.9,
+    11.8
+   ],
+   "width_mm_area_weighted_median": 9.8,
+   "total_path_m_all": 1001.0,
+   "total_path_m_main": 929.2,
+   "path_m_per_m2_of_canvas": 117.8,
+   "n_len>=1.5cm": 21742,
+   "share_clearly_curved": 0.513,
+   "share_nearly_straight": 0.22,
+   "n_curved": 11150,
+   "arc_radius_cm_curved_p10_25_50_75_90": [
+    0.96,
+    1.27,
+    1.74,
+    2.36,
+    3.2
+   ],
+   "radius_bands_share_of_curved": {
+    "fingers <4 cm": 0.957,
+    "wrist 4-15 cm": 0.043,
+    "elbow 15-45 cm": 0.0,
+    "shoulder >45 cm": 0.0
+   },
+   "radius_bands_share_of_curved_by_length": {
+    "fingers <4 cm": 0.938,
+    "wrist 4-15 cm": 0.062,
+    "elbow 15-45 cm": 0.0,
+    "shoulder >45 cm": 0.0
+   },
+   "length_bands_share_main": {
+    "<=3 cm (finger travel)": 0.627,
+    "3-10 cm (wrist travel)": 0.372,
+    "10-30 cm (forearm, elbow)": 0.0,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "length_bands_share_of_paint_area": {
+    "<=3 cm (finger travel)": 0.25,
+    "3-10 cm (wrist travel)": 0.749,
+    "10-30 cm (forearm, elbow)": 0.0,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "length_bands_share_of_path": {
+    "<=3 cm (finger travel)": 0.339,
+    "3-10 cm (wrist travel)": 0.66,
+    "10-30 cm (forearm, elbow)": 0.0,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "straight_orientation_share_15deg_bins": [
+    0.191,
+    0.17,
+    0.066,
+    0.053,
+    0.076,
+    0.059,
+    0.044,
+    0.049,
+    0.027,
+    0.028,
+    0.085,
+    0.151
+   ],
+   "orientation_peak_bin_share (1/12=0.083 if none)": 0.191,
+   "orientation_anisotropy (0 none, 1 all parallel)": 0.368,
+   "share_rising_right(0-90deg)_of_straight_length": 0.617,
+   "neighbour_pairs": 131008,
+   "side_by_side_links": 4776,
+   "strokes(>=1cm)_in_runs_of_3+": 0.118,
+   "runs_of_3+: count, median size, p90 size, max": [
+    895,
+    3.0,
+    5.0,
+    11
+   ],
+   "spacing_mm_median": 8.6,
+   "spacing_CV_all_links_pooled": 0.371,
+   "spacing_CV_within_run_median (runs with 4+ links)": 0.236,
+   "length_CV_within_run_median": 0.239,
+   "length_CV_all_strokes>=1cm": 0.524
+  },
+  "synA_cap6": {
+   "n_all": 3610,
+   "n_main(area>=0.25cm2)": 2502,
+   "area_share_main": 0.957,
+   "painted_area_covered_share": 0.999,
+   "length_cm_main_p10_25_50_75_90": [
+    0.77,
+    1.03,
+    1.62,
+    2.99,
+    4.71
+   ],
+   "length_cm_area_weighted_median": 3.41,
+   "length_max_cm": 9.7,
+   "length_p99_cm": 7.3,
+   "width_mm_main_p10_50_90": [
+    3.8,
+    5.0,
+    7.8
+   ],
+   "width_mm_area_weighted_median": 6.4,
+   "total_path_m_all": 61.3,
+   "total_path_m_main": 55.4,
+   "path_m_per_m2_of_canvas": 170.2,
+   "n_len>=1.5cm": 1341,
+   "share_clearly_curved": 0.538,
+   "share_nearly_straight": 0.216,
+   "n_curved": 721,
+   "arc_radius_cm_curved_p10_25_50_75_90": [
+    0.84,
+    1.14,
+    1.49,
+    2.11,
+    2.83
+   ],
+   "radius_bands_share_of_curved": {
+    "fingers <4 cm": 0.979,
+    "wrist 4-15 cm": 0.021,
+    "elbow 15-45 cm": 0.0,
+    "shoulder >45 cm": 0.0
+   },
+   "radius_bands_share_of_curved_by_length": {
+    "fingers <4 cm": 0.972,
+    "wrist 4-15 cm": 0.028,
+    "elbow 15-45 cm": 0.0,
+    "shoulder >45 cm": 0.0
+   },
+   "length_bands_share_main": {
+    "<=3 cm (finger travel)": 0.751,
+    "3-10 cm (wrist travel)": 0.249,
+    "10-30 cm (forearm, elbow)": 0.0,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "length_bands_share_of_paint_area": {
+    "<=3 cm (finger travel)": 0.398,
+    "3-10 cm (wrist travel)": 0.602,
+    "10-30 cm (forearm, elbow)": 0.0,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "length_bands_share_of_path": {
+    "<=3 cm (finger travel)": 0.481,
+    "3-10 cm (wrist travel)": 0.519,
+    "10-30 cm (forearm, elbow)": 0.0,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "straight_orientation_share_15deg_bins": [
+    0.092,
+    0.114,
+    0.087,
+    0.08,
+    0.084,
+    0.088,
+    0.071,
+    0.071,
+    0.075,
+    0.074,
+    0.08,
+    0.084
+   ],
+   "orientation_peak_bin_share (1/12=0.083 if none)": 0.114,
+   "orientation_anisotropy (0 none, 1 all parallel)": 0.075,
+   "share_rising_right(0-90deg)_of_straight_length": 0.546,
+   "neighbour_pairs": 9399,
+   "side_by_side_links": 432,
+   "strokes(>=1cm)_in_runs_of_3+": 0.171,
+   "runs_of_3+: count, median size, p90 size, max": [
+    90,
+    3.0,
+    5.0,
+    8
+   ],
+   "spacing_mm_median": 5.0,
+   "spacing_CV_all_links_pooled": 0.331,
+   "spacing_CV_within_run_median (runs with 4+ links)": 0.206,
+   "length_CV_within_run_median": 0.306,
+   "length_CV_all_strokes>=1cm": 0.619
+  },
+  "synB_cap6": {
+   "n_all": 2290,
+   "n_main(area>=0.25cm2)": 1708,
+   "area_share_main": 0.978,
+   "painted_area_covered_share": 0.999,
+   "length_cm_main_p10_25_50_75_90": [
+    0.89,
+    1.21,
+    2.05,
+    3.81,
+    5.45
+   ],
+   "length_cm_area_weighted_median": 4.15,
+   "length_max_cm": 7.7,
+   "length_p99_cm": 6.8,
+   "width_mm_main_p10_50_90": [
+    3.9,
+    6.7,
+    9.6
+   ],
+   "width_mm_area_weighted_median": 8.7,
+   "total_path_m_all": 47.8,
+   "total_path_m_main": 44.8,
+   "path_m_per_m2_of_canvas": 132.9,
+   "n_len>=1.5cm": 1103,
+   "share_clearly_curved": 0.41,
+   "share_nearly_straight": 0.337,
+   "n_curved": 452,
+   "arc_radius_cm_curved_p10_25_50_75_90": [
+    1.11,
+    1.46,
+    2.01,
+    2.95,
+    4.76
+   ],
+   "radius_bands_share_of_curved": {
+    "fingers <4 cm": 0.863,
+    "wrist 4-15 cm": 0.137,
+    "elbow 15-45 cm": 0.0,
+    "shoulder >45 cm": 0.0
+   },
+   "radius_bands_share_of_curved_by_length": {
+    "fingers <4 cm": 0.794,
+    "wrist 4-15 cm": 0.206,
+    "elbow 15-45 cm": 0.0,
+    "shoulder >45 cm": 0.0
+   },
+   "length_bands_share_main": {
+    "<=3 cm (finger travel)": 0.67,
+    "3-10 cm (wrist travel)": 0.33,
+    "10-30 cm (forearm, elbow)": 0.0,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "length_bands_share_of_paint_area": {
+    "<=3 cm (finger travel)": 0.318,
+    "3-10 cm (wrist travel)": 0.682,
+    "10-30 cm (forearm, elbow)": 0.0,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "length_bands_share_of_path": {
+    "<=3 cm (finger travel)": 0.401,
+    "3-10 cm (wrist travel)": 0.599,
+    "10-30 cm (forearm, elbow)": 0.0,
+    ">30 cm (whole arm, shoulder)": 0.0
+   },
+   "straight_orientation_share_15deg_bins": [
+    0.098,
+    0.065,
+    0.046,
+    0.048,
+    0.055,
+    0.079,
+    0.131,
+    0.118,
+    0.074,
+    0.077,
+    0.112,
+    0.097
+   ],
+   "orientation_peak_bin_share (1/12=0.083 if none)": 0.131,
+   "orientation_anisotropy (0 none, 1 all parallel)": 0.138,
+   "share_rising_right(0-90deg)_of_straight_length": 0.391,
+   "neighbour_pairs": 6224,
+   "side_by_side_links": 373,
+   "strokes(>=1cm)_in_runs_of_3+": 0.213,
+   "runs_of_3+: count, median size, p90 size, max": [
+    78,
+    3.0,
+    5.599999999999994,
+    13
+   ],
+   "spacing_mm_median": 7.9,
+   "spacing_CV_all_links_pooled": 0.264,
+   "spacing_CV_within_run_median (runs with 4+ links)": 0.142,
+   "length_CV_within_run_median": 0.285,
+   "length_CV_all_strokes>=1cm": 0.567
+  },
+  "sn25_cap400": {
+   "n_all": 6018,
+   "n_main(area>=0.25cm2)": 3492,
+   "area_share_main": 0.954,
+   "painted_area_covered_share": 1.0,
+   "length_cm_main_p10_25_50_75_90": [
+    0.91,
+    1.2,
+    1.89,
+    3.25,
+    5.8
+   ],
+   "length_cm_area_weighted_median": 5.42,
+   "length_max_cm": 35.1,
+   "length_p99_cm": 15.4,
+   "width_mm_main_p10_50_90": [
+    3.1,
+    4.3,
+    7.3
+   ],
+   "width_mm_area_weighted_median": 6.7,
+   "total_path_m_all": 114.0,
+   "total_path_m_main": 100.2,
+   "path_m_per_m2_of_canvas": 167.9,
+   "n_len>=1.5cm": 2190,
+   "share_clearly_curved": 0.384,
+   "share_nearly_straight": 0.358,
+   "n_curved": 841,
+   "arc_radius_cm_curved_p10_25_50_75_90": [
+    1.15,
+    1.61,
+    2.34,
+    3.77,
+    6.51
+   ],
+   "radius_bands_share_of_curved": {
+    "fingers <4 cm": 0.772,
+    "wrist 4-15 cm": 0.224,
+    "elbow 15-45 cm": 0.005,
+    "shoulder >45 cm": 0.0
+   },
+   "radius_bands_share_of_curved_by_length": {
+    "fingers <4 cm": 0.561,
+    "wrist 4-15 cm": 0.422,
+    "elbow 15-45 cm": 0.017,
+    "shoulder >45 cm": 0.0
+   },
+   "length_bands_share_main": {
+    "<=3 cm (finger travel)": 0.717,
+    "3-10 cm (wrist travel)": 0.25,
+    "10-30 cm (forearm, elbow)": 0.032,
+    ">30 cm (whole arm, shoulder)": 0.001
+   },
+   "length_bands_share_of_paint_area": {
+    "<=3 cm (finger travel)": 0.263,
+    "3-10 cm (wrist travel)": 0.445,
+    "10-30 cm (forearm, elbow)": 0.28,
+    ">30 cm (whole arm, shoulder)": 0.012
+   },
+   "length_bands_share_of_path": {
+    "<=3 cm (finger travel)": 0.393,
+    "3-10 cm (wrist travel)": 0.436,
+    "10-30 cm (forearm, elbow)": 0.164,
+    ">30 cm (whole arm, shoulder)": 0.007
+   },
+   "straight_orientation_share_15deg_bins": [
+    0.114,
+    0.154,
+    0.124,
+    0.067,
+    0.042,
+    0.05,
+    0.095,
+    0.052,
+    0.029,
+    0.047,
+    0.079,
+    0.146
+   ],
+   "orientation_peak_bin_share (1/12=0.083 if none)": 0.154,
+   "orientation_anisotropy (0 none, 1 all parallel)": 0.269,
+   "share_rising_right(0-90deg)_of_straight_length": 0.551,
+   "neighbour_pairs": 14991,
+   "side_by_side_links": 1058,
+   "strokes(>=1cm)_in_runs_of_3+": 0.314,
+   "runs_of_3+: count, median size, p90 size, max": [
+    213,
+    3.0,
+    7.0,
+    18
+   ],
+   "spacing_mm_median": 4.6,
+   "spacing_CV_all_links_pooled": 0.428,
+   "spacing_CV_within_run_median (runs with 4+ links)": 0.242,
+   "length_CV_within_run_median": 0.306,
+   "length_CV_all_strokes>=1cm": 0.98
+  },
+  "monet25_cap400": {
+   "n_all": 26274,
+   "n_main(area>=0.25cm2)": 14192,
+   "area_share_main": 0.956,
+   "painted_area_covered_share": 1.0,
+   "length_cm_main_p10_25_50_75_90": [
+    0.84,
+    1.06,
+    1.59,
+    2.82,
+    5.26
+   ],
+   "length_cm_area_weighted_median": 6.74,
+   "length_max_cm": 416.0,
+   "length_p99_cm": 16.6,
+   "width_mm_main_p10_50_90": [
+    3.2,
+    4.6,
+    9.5
+   ],
+   "width_mm_area_weighted_median": 10.5,
+   "total_path_m_all": 442.6,
+   "total_path_m_main": 378.6,
+   "path_m_per_m2_of_canvas": 125.2,
+   "n_len>=1.5cm": 7560,
+   "share_clearly_curved": 0.478,
+   "share_nearly_straight": 0.264,
+   "n_curved": 3615,
+   "arc_radius_cm_curved_p10_25_50_75_90": [
+    0.92,
+    1.25,
+    1.84,
+    2.77,
+    4.21
+   ],
+   "radius_bands_share_of_curved": {
+    "fingers <4 cm": 0.886,
+    "wrist 4-15 cm": 0.111,
+    "elbow 15-45 cm": 0.003,
+    "shoulder >45 cm": 0.001
+   },
+   "radius_bands_share_of_curved_by_length": {
+    "fingers <4 cm": 0.681,
+    "wrist 4-15 cm": 0.268,
+    "elbow 15-45 cm": 0.018,
+    "shoulder >45 cm": 0.033
+   },
+   "length_bands_share_main": {
+    "<=3 cm (finger travel)": 0.771,
+    "3-10 cm (wrist travel)": 0.199,
+    "10-30 cm (forearm, elbow)": 0.028,
+    ">30 cm (whole arm, shoulder)": 0.002
+   },
+   "length_bands_share_of_paint_area": {
+    "<=3 cm (finger travel)": 0.229,
+    "3-10 cm (wrist travel)": 0.376,
+    "10-30 cm (forearm, elbow)": 0.28,
+    ">30 cm (whole arm, shoulder)": 0.114
+   },
+   "length_bands_share_of_path": {
+    "<=3 cm (finger travel)": 0.422,
+    "3-10 cm (wrist travel)": 0.371,
+    "10-30 cm (forearm, elbow)": 0.155,
+    ">30 cm (whole arm, shoulder)": 0.052
+   },
+   "straight_orientation_share_15deg_bins": [
+    0.111,
+    0.073,
+    0.034,
+    0.054,
+    0.098,
+    0.139,
+    0.145,
+    0.136,
+    0.069,
+    0.041,
+    0.047,
+    0.052
+   ],
+   "orientation_peak_bin_share (1/12=0.083 if none)": 0.145,
+   "orientation_anisotropy (0 none, 1 all parallel)": 0.213,
+   "share_rising_right(0-90deg)_of_straight_length": 0.51,
+   "neighbour_pairs": 64445,
+   "side_by_side_links": 2182,
+   "strokes(>=1cm)_in_runs_of_3+": 0.143,
+   "runs_of_3+: count, median size, p90 size, max": [
+    450,
+    3.0,
+    5.0,
+    12
+   ],
+   "spacing_mm_median": 5.1,
+   "spacing_CV_all_links_pooled": 0.527,
+   "spacing_CV_within_run_median (runs with 4+ links)": 0.269,
+   "length_CV_within_run_median": 0.276,
+   "length_CV_all_strokes>=1cm": 1.787
+  },
+  "synB_cap400": {
+   "n_all": 1908,
+   "n_main(area>=0.25cm2)": 1344,
+   "area_share_main": 0.979,
+   "painted_area_covered_share": 0.999,
+   "length_cm_main_p10_25_50_75_90": [
+    0.87,
+    1.1,
+    1.78,
+    3.04,
+    5.88
+   ],
+   "length_cm_area_weighted_median": 6.26,
+   "length_max_cm": 61.3,
+   "length_p99_cm": 20.4,
+   "width_mm_main_p10_50_90": [
+    3.7,
+    6.1,
+    9.8
+   ],
+   "width_mm_area_weighted_median": 9.6,
+   "total_path_m_all": 42.7,
+   "total_path_m_main": 39.8,
+   "path_m_per_m2_of_canvas": 118.7,
+   "n_len>=1.5cm": 779,
+   "share_clearly_curved": 0.43,
+   "share_nearly_straight": 0.303,
+   "n_curved": 335,
+   "arc_radius_cm_curved_p10_25_50_75_90": [
+    1.13,
+    1.45,
+    2.01,
+    2.94,
+    4.27
+   ],
+   "radius_bands_share_of_curved": {
+    "fingers <4 cm": 0.887,
+    "wrist 4-15 cm": 0.104,
+    "elbow 15-45 cm": 0.009,
+    "shoulder >45 cm": 0.0
+   },
+   "radius_bands_share_of_curved_by_length": {
+    "fingers <4 cm": 0.705,
+    "wrist 4-15 cm": 0.255,
+    "elbow 15-45 cm": 0.04,
+    "shoulder >45 cm": 0.0
+   },
+   "length_bands_share_main": {
+    "<=3 cm (finger travel)": 0.743,
+    "3-10 cm (wrist travel)": 0.217,
+    "10-30 cm (forearm, elbow)": 0.037,
+    ">30 cm (whole arm, shoulder)": 0.003
+   },
+   "length_bands_share_of_paint_area": {
+    "<=3 cm (finger travel)": 0.26,
+    "3-10 cm (wrist travel)": 0.387,
+    "10-30 cm (forearm, elbow)": 0.265,
+    ">30 cm (whole arm, shoulder)": 0.088
+   },
+   "length_bands_share_of_path": {
+    "<=3 cm (finger travel)": 0.382,
+    "3-10 cm (wrist travel)": 0.369,
+    "10-30 cm (forearm, elbow)": 0.206,
+    ">30 cm (whole arm, shoulder)": 0.043
+   },
+   "straight_orientation_share_15deg_bins": [
+    0.068,
+    0.045,
+    0.053,
+    0.054,
+    0.045,
+    0.112,
+    0.101,
+    0.15,
+    0.051,
+    0.068,
+    0.146,
+    0.109
+   ],
+   "orientation_peak_bin_share (1/12=0.083 if none)": 0.15,
+   "orientation_anisotropy (0 none, 1 all parallel)": 0.135,
+   "share_rising_right(0-90deg)_of_straight_length": 0.376,
+   "neighbour_pairs": 4992,
+   "side_by_side_links": 182,
+   "strokes(>=1cm)_in_runs_of_3+": 0.101,
+   "runs_of_3+: count, median size, p90 size, max": [
+    33,
+    3.0,
+    4.800000000000001,
+    5
+   ],
+   "spacing_mm_median": 7.4,
+   "spacing_CV_all_links_pooled": 0.328,
+   "spacing_CV_within_run_median (runs with 4+ links)": 0.125,
+   "length_CV_within_run_median": 0.299,
+   "length_CV_all_strokes>=1cm": 1.251
+  }
+ },
+ "extra": {
+  "sn25_cap6": {
+   "canvas_m2": 0.679,
+   "n_marks": 4047,
+   "marks_per_m2": 5962,
+   "path_on_canvas_m": 113.9,
+   "air_between_marks_m_nearest_next_rule": 34.5,
+   "jump_cm_median_p90_max": [
+    0.55,
+    1.53,
+    41.74
+   ],
+   "brush_on_canvas_min_at_tempo1": 28.2,
+   "stroke_duration_s_p10_50_90": [
+    0.3,
+    0.4,
+    0.57
+   ],
+   "marks_longer_than_cm": {
+    "10": 16,
+    "15": 0,
+    "20": 0,
+    "30": 0,
+    "50": 0
+   },
+   "marks_longer_than_cm_per_m2": {
+    "10": 23.6,
+    "15": 0.0,
+    "20": 0.0,
+    "30": 0.0,
+    "50": 0.0
+   },
+   "body_positions(reach 0.75x81.4cm, 40cm from canvas -> 46cm on canvas)": [
+    4,
+    1.03
+   ],
+   "body_positions(reach 0.90x81.4cm, 40cm from canvas -> 61cm on canvas)": [
+    1,
+    0.0
+   ],
+   "body_positions(reach 1.00x81.4cm, 40cm from canvas -> 71cm on canvas)": [
+    1,
+    0.0
+   ]
+  },
+  "sn25_cap400": {
+   "canvas_m2": 0.679,
+   "n_marks": 3492,
+   "marks_per_m2": 5145,
+   "path_on_canvas_m": 100.2,
+   "air_between_marks_m_nearest_next_rule": 31.9,
+   "jump_cm_median_p90_max": [
+    0.57,
+    1.69,
+    63.93
+   ],
+   "brush_on_canvas_min_at_tempo1": 24.0,
+   "stroke_duration_s_p10_50_90": [
+    0.3,
+    0.39,
+    0.56
+   ],
+   "marks_longer_than_cm": {
+    "10": 113,
+    "15": 42,
+    "20": 15,
+    "30": 2,
+    "50": 0
+   },
+   "marks_longer_than_cm_per_m2": {
+    "10": 166.5,
+    "15": 61.9,
+    "20": 22.1,
+    "30": 2.9,
+    "50": 0.0
+   }
+  },
+  "monet25_cap6": {
+   "canvas_m2": 3.536,
+   "n_marks": 18575,
+   "marks_per_m2": 5253,
+   "path_on_canvas_m": 482.5,
+   "air_between_marks_m_nearest_next_rule": 170.3,
+   "jump_cm_median_p90_max": [
+    0.57,
+    1.65,
+    161.57
+   ],
+   "brush_on_canvas_min_at_tempo1": 125.9,
+   "stroke_duration_s_p10_50_90": [
+    0.3,
+    0.39,
+    0.55
+   ],
+   "marks_longer_than_cm": {
+    "10": 17,
+    "15": 0,
+    "20": 0,
+    "30": 0,
+    "50": 0
+   },
+   "marks_longer_than_cm_per_m2": {
+    "10": 4.8,
+    "15": 0.0,
+    "20": 0.0,
+    "30": 0.0,
+    "50": 0.0
+   },
+   "body_positions(reach 0.75x81.4cm, 40cm from canvas -> 46cm on canvas)": [
+    16,
+    5.8
+   ],
+   "body_positions(reach 0.90x81.4cm, 40cm from canvas -> 61cm on canvas)": [
+    8,
+    3.82
+   ],
+   "body_positions(reach 1.00x81.4cm, 40cm from canvas -> 71cm on canvas)": [
+    6,
+    3.81
+   ]
+  },
+  "monet25_cap400": {
+   "canvas_m2": 3.536,
+   "n_marks": 14192,
+   "marks_per_m2": 4014,
+   "path_on_canvas_m": 378.6,
+   "air_between_marks_m_nearest_next_rule": 145.7,
+   "jump_cm_median_p90_max": [
+    0.63,
+    1.96,
+    63.79
+   ],
+   "brush_on_canvas_min_at_tempo1": 93.8,
+   "stroke_duration_s_p10_50_90": [
+    0.29,
+    0.36,
+    0.54
+   ],
+   "marks_longer_than_cm": {
+    "10": 427,
+    "15": 171,
+    "20": 91,
+    "30": 33,
+    "50": 10
+   },
+   "marks_longer_than_cm_per_m2": {
+    "10": 120.8,
+    "15": 48.4,
+    "20": 25.7,
+    "30": 9.3,
+    "50": 2.8
+   }
+  },
+  "triptych_666_1959": {
+   "body_positions(reach 0.75, r 46cm)": [
+    89,
+    55.34
+   ],
+   "body_positions(reach 0.90, r 61cm)": [
+    44,
+    27.96
+   ],
+   "body_positions(reach 1.00, r 71cm)": [
+    35,
+    34.88
+   ],
+   "one_sideways_pass_m": 12.76
+  },
+  "panel_712_1959": {
+   "body_positions(reach 0.75, r 46cm)": [
+    43,
+    28.93
+   ],
+   "body_positions(reach 0.90, r 61cm)": [
+    23,
+    18.6
+   ],
+   "body_positions(reach 1.00, r 71cm)": [
+    17,
+    15.65
+   ],
+   "one_sideways_pass_m": 5.99
+  }
+ }
+}
