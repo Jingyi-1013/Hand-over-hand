@@ -1,6 +1,8 @@
 # Hand Over Hand: a body redraws The Starry Night
 
-A painting keeps the movement of the hand but loses the time. Nothing in the paint says whether a mark took half a second or two. *Hand Over Hand* reads the marks of Vincent van Gogh's *The Starry Night* and lets a living body give the time back.
+Hand Over Hand is an interactive installation by Rui Ma and Jingyi Mao, made for the MoMA × Anthropic Creative Sprint. A visitor rests their hand on a 3D-printed, sensor-equipped hand, and their live pulse and hand motion are turned into brushstrokes that drive a simulated robot arm repainting Van Gogh's *The Starry Night*.
+
+The painting still holds the movement of each brushstroke, but it has lost the time each mark took to make. We trace Van Gogh's strokes from the image and turn them into robot-arm paths, then let the visitor's heartbeat decide how long each mark takes, so the painting is made again at the pace of a living body.
 
 Final project for *Computational Text from A to Z* (ITP, Fall 2026), by Jingyi Mao. It builds on *Hand Over Hand*, a team project by Rui Ma and Jingyi Mao for the MoMA × Anthropic Creative Sprint: https://handoverhand.awisehorse.com/
 
